@@ -1,0 +1,59 @@
+ram_id;suchbegriff;match_art;eindeutig
+kingston-kf432c16bbk2-16;kf432c16bbk2 16;artikelnummer;true
+kingston-kf432c16bbk2-16;kf432c16bbk216;artikelnummer;true
+kingston-kf432c16bbk2-16;kingston fury beast 16gb 3200;kandidat;false
+kingston-kf432c16bbk2-32;kf432c16bbk2 32;artikelnummer;true
+kingston-kf432c16bbk2-32;kf432c16bbk232;artikelnummer;true
+kingston-kf432c16bbk2-32;kingston fury beast 32gb 3200;kandidat;false
+kingston-kf436c18bbk2-32;kf436c18bbk2 32;artikelnummer;true
+kingston-kf436c18bbk2-32;kf436c18bbk232;artikelnummer;true
+kingston-kf436c18bbk2-32;kingston fury beast 32gb 3600;kandidat;false
+kingston-kf432c16bbak2-16;kf432c16bbak2 16;artikelnummer;true
+kingston-kf432c16bbak2-16;kf432c16bbak216;artikelnummer;true
+kingston-kf432c16bbak2-16;kingston fury beast rgb 16gb 3200;kandidat;false
+kingston-kf432c16bbak2-32;kf432c16bbak2 32;artikelnummer;true
+kingston-kf432c16bbak2-32;kf432c16bbak232;artikelnummer;true
+kingston-kf432c16bbak2-32;kingston fury beast rgb 32gb 3200;kandidat;false
+kingston-kf436c18bbak2-32;kf436c18bbak2 32;artikelnummer;true
+kingston-kf436c18bbak2-32;kf436c18bbak232;artikelnummer;true
+kingston-kf436c18bbak2-32;kingston fury beast rgb 32gb 3600;kandidat;false
+kingston-kf552c40bbk2-32;kf552c40bbk2 32;artikelnummer;true
+kingston-kf552c40bbk2-32;kf552c40bbk232;artikelnummer;true
+kingston-kf552c40bbk2-32;kingston fury beast 32gb 5200;kandidat;false
+kingston-kf556c40bbk2-32;kf556c40bbk2 32;artikelnummer;true
+kingston-kf556c40bbk2-32;kf556c40bbk232;artikelnummer;true
+kingston-kf556c40bbk2-32;kingston fury beast 32gb 5600;kandidat;false
+kingston-kf560c40bbk2-32;kf560c40bbk2 32;artikelnummer;true
+kingston-kf560c40bbk2-32;kf560c40bbk232;artikelnummer;true
+kingston-kf560c40bbk2-32;kingston fury beast 32gb 6000;kandidat;false
+kingston-kf564c32bbk2-32;kf564c32bbk2 32;artikelnummer;true
+kingston-kf564c32bbk2-32;kf564c32bbk232;artikelnummer;true
+kingston-kf564c32bbk2-32;kingston fury beast 32gb 6400;kandidat;false
+kingston-kf556c40bbk2-64;kf556c40bbk2 64;artikelnummer;true
+kingston-kf556c40bbk2-64;kf556c40bbk264;artikelnummer;true
+kingston-kf556c40bbk2-64;kingston fury beast 64gb 5600;kandidat;false
+kingston-kf560c40bbk2-64;kf560c40bbk2 64;artikelnummer;true
+kingston-kf560c40bbk2-64;kf560c40bbk264;artikelnummer;true
+kingston-kf560c40bbk2-64;kingston fury beast 64gb 6000;kandidat;false
+kingston-kf556c36bbek2-32;kf556c36bbek2 32;artikelnummer;true
+kingston-kf556c36bbek2-32;kf556c36bbek232;artikelnummer;true
+kingston-kf556c36bbek2-32;kingston fury beast 32gb 5600;kandidat;false
+kingston-kf560c36bbek2-32;kf560c36bbek2 32;artikelnummer;true
+kingston-kf560c36bbek2-32;kf560c36bbek232;artikelnummer;true
+kingston-kf560c36bbek2-32;kingston fury beast 32gb 6000;kandidat;false
+kingston-kf560c30bbek2-32;kf560c30bbek2 32;artikelnummer;true
+kingston-kf560c30bbek2-32;kf560c30bbek232;artikelnummer;true
+kingston-kf560c30bbek2-32;kingston fury beast 32gb 6000;kandidat;false
+kingston-kf560c36bbek2-64;kf560c36bbek2 64;artikelnummer;true
+kingston-kf560c36bbek2-64;kf560c36bbek264;artikelnummer;true
+kingston-kf560c36bbek2-64;kingston fury beast 64gb 6000;kandidat;false
+kingston-kf560c30bbeak2-32;kf560c30bbeak2 32;artikelnummer;true
+kingston-kf560c30bbeak2-32;kf560c30bbeak232;artikelnummer;true
+kingston-kf560c30bbeak2-32;kingston fury beast rgb 32gb 6000;kandidat;false
+kingston-kf560c36bbeak2-32;kf560c36bbeak2 32;artikelnummer;true
+kingston-kf560c36bbeak2-32;kf560c36bbeak232;artikelnummer;true
+kingston-kf560c36bbeak2-32;kingston fury beast rgb 32gb 6000;kandidat;false
+corsair-cmk16gx4m2b3200c16;cmk16gx4m2b3200c16;artikelnummer;true
+corsair-cmk16gx4m2b3200c16;corsair vengeance lpx 16gb 3200;kandidat;false
+corsair-cmk32gx4m2e3200c16;cmk32gx4m2e3200c16;artikelnummer;true
+corsair-cmk32gx4m2e3200c16;corsair vengeance lpx 32gb 3200;kandidat;false

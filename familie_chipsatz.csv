@@ -1,0 +1,85 @@
+familie;chipsatz;bios_update;hersteller_freigabe_noetig;sicherheit;hinweis
+Zen 2;A320;ja;true;mittel;Nur mit BIOS der Boardhersteller, Update ohne alte CPU ggf. unmöglich
+Zen 2;B350;ja;true;mittel;Nur mit BIOS der Boardhersteller, Update ohne alte CPU ggf. unmöglich
+Zen 2;X370;ja;true;mittel;Nur mit BIOS der Boardhersteller, Update ohne alte CPU ggf. unmöglich
+Zen 2;B450;moeglich;false;mittel;Frühe Boards brauchen BIOS-Update
+Zen 2;X470;moeglich;false;mittel;Frühe Boards brauchen BIOS-Update
+Zen 2;A520;nein;false;hoch;
+Zen 2;B550;nein;false;hoch;
+Zen 2;X570;nein;false;hoch;
+Zen 3;A320;ja;true;niedrig;AMD unterstützt Zen 3 offiziell nicht auf 300er-Boards, nur über Hersteller-BIOS
+Zen 3;B350;ja;true;niedrig;AMD unterstützt Zen 3 offiziell nicht auf 300er-Boards, nur über Hersteller-BIOS
+Zen 3;X370;ja;true;niedrig;AMD unterstützt Zen 3 offiziell nicht auf 300er-Boards, nur über Hersteller-BIOS
+Zen 3;B450;ja;false;hoch;BIOS-Update nötig (AGESA 1.1.0.0 oder neuer)
+Zen 3;X470;ja;false;hoch;BIOS-Update nötig (AGESA 1.1.0.0 oder neuer)
+Zen 3;A520;moeglich;false;mittel;Boards aus frühen Chargen brauchen BIOS-Update
+Zen 3;B550;moeglich;false;mittel;Boards aus frühen Chargen brauchen BIOS-Update
+Zen 3;X570;moeglich;false;mittel;Boards aus frühen Chargen brauchen BIOS-Update
+Zen 4;A620;nein;false;mittel;
+Zen 4;B650;nein;false;mittel;
+Zen 4;B650E;nein;false;mittel;
+Zen 4;X670;nein;false;mittel;
+Zen 4;X670E;nein;false;mittel;
+Zen 4;B840;nein;false;mittel;
+Zen 4;B850;nein;false;mittel;
+Zen 4;X870;nein;false;mittel;
+Zen 4;X870E;nein;false;mittel;
+Zen 5;A620;moeglich;false;mittel;Ältere BIOS-Stände erkennen Zen 5 nicht
+Zen 5;B650;moeglich;false;mittel;Ältere BIOS-Stände erkennen Zen 5 nicht
+Zen 5;B650E;moeglich;false;mittel;Ältere BIOS-Stände erkennen Zen 5 nicht
+Zen 5;X670;moeglich;false;mittel;Ältere BIOS-Stände erkennen Zen 5 nicht
+Zen 5;X670E;moeglich;false;mittel;Ältere BIOS-Stände erkennen Zen 5 nicht
+Zen 5;B840;unbekannt;false;niedrig;
+Zen 5;B850;unbekannt;false;niedrig;
+Zen 5;X870;unbekannt;false;niedrig;
+Zen 5;X870E;unbekannt;false;niedrig;
+Coffee Lake Refresh;H310;ja;false;mittel;BIOS-Update nötig, VRM-Eignung boardabhängig
+Coffee Lake Refresh;B360;ja;false;mittel;BIOS-Update nötig, VRM-Eignung boardabhängig
+Coffee Lake Refresh;B365;nein;false;hoch;
+Coffee Lake Refresh;H370;ja;false;mittel;BIOS-Update nötig, VRM-Eignung boardabhängig
+Coffee Lake Refresh;Q370;ja;false;mittel;BIOS-Update nötig, VRM-Eignung boardabhängig
+Coffee Lake Refresh;Z370;ja;false;mittel;BIOS-Update nötig, VRM-Eignung boardabhängig
+Coffee Lake Refresh;Z390;nein;false;hoch;
+Alder Lake;H610;nein;false;hoch;
+Alder Lake;B660;nein;false;hoch;
+Alder Lake;H670;nein;false;hoch;
+Alder Lake;Q670;nein;false;hoch;
+Alder Lake;W680;nein;false;hoch;
+Alder Lake;Z690;nein;false;hoch;
+Alder Lake;B760;nein;false;hoch;
+Alder Lake;H770;nein;false;hoch;
+Alder Lake;Z790;nein;false;hoch;
+Raptor Lake;H610;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;B660;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;H670;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;Q670;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;W680;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;Z690;ja;false;hoch;BIOS-Update nötig
+Raptor Lake;B760;nein;false;mittel;
+Raptor Lake;H770;nein;false;mittel;
+Raptor Lake;Z790;nein;false;mittel;
+Raptor Lake Refresh;H610;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;B660;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;H670;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;Q670;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;W680;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;Z690;ja;false;hoch;BIOS-Update nötig
+Raptor Lake Refresh;B760;moeglich;false;mittel;Boards aus früher Produktion brauchen BIOS-Update
+Raptor Lake Refresh;H770;moeglich;false;mittel;Boards aus früher Produktion brauchen BIOS-Update
+Raptor Lake Refresh;Z790;moeglich;false;mittel;Boards aus früher Produktion brauchen BIOS-Update
+Comet Lake;H410;nein;false;mittel;
+Rocket Lake;H410;ja;true;mittel;Nicht jedes Board bekommt das Update, Herstellerliste prüfen
+Comet Lake;B460;nein;false;mittel;
+Rocket Lake;B460;ja;true;mittel;Nicht jedes Board bekommt das Update, Herstellerliste prüfen
+Comet Lake;H470;nein;false;mittel;
+Rocket Lake;H470;ja;true;mittel;Nicht jedes Board bekommt das Update, Herstellerliste prüfen
+Comet Lake;Z490;nein;false;mittel;
+Rocket Lake;Z490;ja;true;mittel;Nicht jedes Board bekommt das Update, Herstellerliste prüfen
+Comet Lake;H510;nein;false;mittel;
+Rocket Lake;H510;nein;false;mittel;
+Comet Lake;B560;nein;false;mittel;
+Rocket Lake;B560;nein;false;mittel;
+Comet Lake;H570;nein;false;mittel;
+Rocket Lake;H570;nein;false;mittel;
+Comet Lake;Z590;nein;false;mittel;
+Rocket Lake;Z590;nein;false;mittel;

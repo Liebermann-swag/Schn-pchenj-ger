@@ -1,0 +1,11 @@
+cpu_id;chipsatz;bios_update;hersteller_freigabe_noetig;sicherheit;hinweis
+amd-ryzen-7-5800x3d;A520;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-5800x3d;B550;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-5800x3d;X570;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-5700x3d;A520;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-5700x3d;B550;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-5700x3d;X570;ja;false;mittel;X3D-Modelle brauchen ein aktuelles BIOS (AGESA 1.2.0.x oder neuer)
+amd-ryzen-7-7800x3d;B650;moeglich;false;mittel;7800X3D kam nach dem Boardstart, frühe BIOS-Stände erkennen ihn evtl. nicht
+amd-ryzen-7-7800x3d;B650E;moeglich;false;mittel;7800X3D kam nach dem Boardstart, frühe BIOS-Stände erkennen ihn evtl. nicht
+amd-ryzen-7-7800x3d;X670;moeglich;false;mittel;7800X3D kam nach dem Boardstart, frühe BIOS-Stände erkennen ihn evtl. nicht
+amd-ryzen-7-7800x3d;X670E;moeglich;false;mittel;7800X3D kam nach dem Boardstart, frühe BIOS-Stände erkennen ihn evtl. nicht

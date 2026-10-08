@@ -1,0 +1,73 @@
+cpu_id;ausschluss
+amd-ryzen-5-3600;3600x
+amd-ryzen-5-3600;3600 x
+amd-ryzen-5-3600;3600xt
+amd-ryzen-5-3600;3600 xt
+amd-ryzen-5-5500;5500gt
+amd-ryzen-5-5500;5500 gt
+amd-ryzen-5-5500;5500u
+amd-ryzen-5-5500;5500 u
+amd-ryzen-5-5600;5600x
+amd-ryzen-5-5600;5600 x
+amd-ryzen-5-5600;5600x3d
+amd-ryzen-5-5600;5600 x3d
+amd-ryzen-5-5600;5600g
+amd-ryzen-5-5600;5600 g
+amd-ryzen-5-5600;5600xt
+amd-ryzen-5-5600;5600 xt
+amd-ryzen-5-5600;5600t
+amd-ryzen-5-5600;5600 t
+amd-ryzen-5-5600;5600f
+amd-ryzen-5-5600;5600 f
+amd-ryzen-5-5600x;5600x3d
+amd-ryzen-5-5600x;5600x 3d
+amd-ryzen-7-5700x;5700x3d
+amd-ryzen-7-5700x;5700x 3d
+amd-ryzen-7-5700x;5700 x3d
+amd-ryzen-7-5800x;5800x3d
+amd-ryzen-7-5800x;5800x 3d
+amd-ryzen-7-5800x;5800 x3d
+amd-ryzen-5-7600;7600x
+amd-ryzen-5-7600;7600 x
+amd-ryzen-5-7600;7600x3d
+amd-ryzen-5-7600;7600 x3d
+amd-ryzen-5-7600x;7600x3d
+amd-ryzen-5-7600x;7600x 3d
+amd-ryzen-7-7700;7700x
+amd-ryzen-7-7700;7700 x
+amd-ryzen-7-7700;7700x3d
+amd-ryzen-7-7700;7700 x3d
+intel-core-i5-9600k;9600kf
+intel-core-i5-9600k;9600k f
+intel-core-i7-9700k;9700kf
+intel-core-i7-9700k;9700k f
+intel-core-i5-12600k;12600kf
+intel-core-i5-12600k;12600k f
+intel-core-i7-12700k;12700kf
+intel-core-i7-12700k;12700k f
+intel-core-i5-13600k;13600kf
+intel-core-i5-13600k;13600k f
+intel-core-i5-14600k;14600kf
+intel-core-i5-14600k;14600k f
+intel-core-i7-14700k;14700kf
+intel-core-i7-14700k;14700k f
+intel-core-i7-13700k;13700kf
+intel-core-i7-13700k;13700k f
+intel-core-i9-9900k;9900kf
+intel-core-i9-9900k;9900k f
+intel-core-i9-9900k;9900ks
+intel-core-i9-9900k;9900k s
+intel-core-i5-10600k;10600kf
+intel-core-i5-10600k;10600k f
+intel-core-i7-10700k;10700kf
+intel-core-i7-10700k;10700k f
+intel-core-i9-10900k;10900kf
+intel-core-i9-10900k;10900k f
+intel-core-i9-10900k;10900ks
+intel-core-i5-11600k;11600kf
+intel-core-i5-11600k;11600k f
+intel-core-i7-11700k;11700kf
+intel-core-i7-11700k;11700k f
+intel-core-i9-11900k;11900kf
+intel-core-i9-11900k;11900k f
+intel-core-i9-11900k;11900ks
