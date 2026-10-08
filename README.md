@@ -68,3 +68,16 @@ How the builder computes what a kit runs at: JEDEC profile = min(profile, CPU sp
 = min(profile, board OC limit), only if the board can overclock memory (`ram_oc`). The fastest result wins; at equal
 speed EXPO is preferred on AMD and XMP on Intel. Speeds above the CPU spec are flagged as overclocking.
 Only 20 kits (18 Kingston FURY Beast, 2 Corsair Vengeance LPX) so far.
+
+## GPU table (added)
+`gpus.csv`: 39 partner cards (30 MSI, 9 ASUS) for NVIDIA RTX 20/30/40 and AMD RX 6000/7000 (RTX 50 not included).
+Columns follow the request (`id;chip;hersteller;modell;vram_gb;laenge_mm;hoehe_mm;dicke_mm;slots;pcie_version;pcie_lanes;leistung_w;empfohlenes_netzteil_w;stromanschluss;videoausgaenge;beleuchtung;suchbegriffe;quelle;quelle2;geprueft;pruefstatus;hinweis`).
+- Values come only from the manufacturer spec pages (MSI "Specification", ASUS "techspec"). Empty = not stated there.
+- `laenge_mm`/`hoehe_mm`/`dicke_mm` = the manufacturer's "length x height x thickness" of the partner card.
+- `slots` is only filled where the manufacturer states it (ASUS rows). For MSI rows use `dicke_mm`.
+- `leistung_w` = MSI "Power consumption" / not stated by ASUS. Empty when the manufacturer gives two values (e.g. "115 W or 120 W").
+- `pcie_lanes` = only where the page states the link width (e.g. x8 on RTX 4060/4060 Ti and RX 6600/7600).
+- `stromanschluss`: "16-pin" is what MSI writes; 12VHPWR vs 12V-2x6 is not stated.
+- `videoausgaenge` on ASUS rows is empty: the ASUS US pages list the ports incompletely.
+- `beleuchtung` is empty everywhere (not in the spec tables).
+- `geprueft = true` means the numbers were copied from the source and re-checked against it; `pruefstatus = teilweise` because fields are empty.
